@@ -8,10 +8,10 @@ Forklift move with the Keyboard Input.
 4. I also add the instruction in panel how to run the game and play.
 
 # Run Project Localy
-1. Open Github and install the zip file when you install it. 
+1. Open Github and install the Package file when you install it. 
 2. I build this project on unity version 6000.5.9f1.
-3. Open the unity hub and click on add. When you press the add button.
-4. It open and select the Zip folder where you download the Project file.
+3. Open the Package in Unity version 6000.5.9f1.
+4. Click on Assets then click on import assets and select the download assets package.
 5. Open the Scene and press the play and game will start.
 
 
