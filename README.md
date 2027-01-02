@@ -14,7 +14,9 @@ Forklift move with the Keyboard Input.
 4. Click on Assets then click on import assets and select the download assets package.
 5. Open the Scene and press the play and game will start.
 
-
+# How to Load the Pallet
+First you use controls WASD and press K button to down the fork under the Pallets when the pallet pickup the pallet go up by pressing L button. So pallet are loaded on the forks of forklift. Now the speed of Forklift is slow down and press space for brake. 
+When the forklift is unloaded then the forklift speed is fast and when the forklift is loaded the speed of forklift is slow.
 # Assets
 click here to see the assets file and script.
 # [Assets](Assets/)
